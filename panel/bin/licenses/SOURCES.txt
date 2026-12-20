@@ -1,0 +1,10 @@
+Third-party tools used by SocialGrab (unchanged official builds):
+
+yt-dlp   - The Unlicense (public domain)
+           Source: https://github.com/yt-dlp/yt-dlp
+Deno     - MIT License
+           Source: https://github.com/denoland/deno
+FFmpeg   - LGPL v3 (shared "lgpl" build by BtbN, version 8.1)
+           FFmpeg source:  https://ffmpeg.org/download.html  and  https://github.com/FFmpeg/FFmpeg
+           Build scripts:  https://github.com/BtbN/FFmpeg-Builds
+           The FFmpeg DLL files can be replaced by the user with any compatible build.

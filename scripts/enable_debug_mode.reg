@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+; SocialGrab - lets Premiere Pro load unsigned (test) panels.
+; CSXS.9 = Premiere 2019, CSXS.10 = 2020, CSXS.11 = 2021-2024, CSXS.12 = 2025+, CSXS.13 = future.
+
+[HKEY_CURRENT_USER\Software\Adobe\CSXS.9]
+"PlayerDebugMode"="1"
+
+[HKEY_CURRENT_USER\Software\Adobe\CSXS.10]
+"PlayerDebugMode"="1"
+
+[HKEY_CURRENT_USER\Software\Adobe\CSXS.11]
+"PlayerDebugMode"="1"
+
+[HKEY_CURRENT_USER\Software\Adobe\CSXS.12]
+"PlayerDebugMode"="1"
+
+[HKEY_CURRENT_USER\Software\Adobe\CSXS.13]
+"PlayerDebugMode"="1"

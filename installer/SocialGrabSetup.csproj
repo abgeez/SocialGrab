@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- SocialGrab Setup - Copyright (c) 2026 Abgeez. All rights reserved.
+       Build:  dotnet build -c Release -p:Edition=online   (small, downloads tools)
+               dotnet build -c Release -p:Edition=offline  (tools inside)          -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Edition Condition="'$(Edition)'==''">online</Edition>
+    <AssemblyName>SocialGrab_Setup_$(Edition)</AssemblyName>
+    <RootNamespace>SocialGrabSetup</RootNamespace>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Company>Abgeez</Company>
+    <Product>SocialGrab</Product>
+    <Copyright>Copyright (c) 2026 Abgeez. All rights reserved.</Copyright>
+    <Description>SocialGrab Setup</Description>
+    <DebugType>none</DebugType>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <BaseOutputPath>bin\$(Edition)\</BaseOutputPath>
+    <BaseIntermediateOutputPath>obj\$(Edition)\</BaseIntermediateOutputPath>
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Edition)'=='offline'">
+    <DefineConstants>$(DefineConstants);OFFLINE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="payload\panel.zip" LogicalName="payload.panel.zip" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(Edition)'=='offline'">
+    <EmbeddedResource Include="payload\tools.zip" LogicalName="payload.tools.zip" />
+    <EmbeddedResource Include="payload\uninstaller.exe" LogicalName="payload.uninstaller.exe" />
+  </ItemGroup>
+</Project>

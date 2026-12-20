@@ -1,0 +1,12 @@
+SocialGrab
+Copyright (c) 2026 Abgeez. All rights reserved.
+
+SocialGrab is free to download and use.
+You may not sell, change, rename or re-publish SocialGrab, or any part of it,
+without written permission from Abgeez.
+
+The tools in the "bin" folder (yt-dlp, FFmpeg, Deno) are made by other people
+and keep their own licenses. See bin\licenses.
+
+Users are responsible for what they download. Only download content you own
+or have permission to use.

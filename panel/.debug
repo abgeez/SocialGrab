@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- For testing only: lets us open the panel's console at http://localhost:8088 in Chrome. -->
+<ExtensionList>
+  <Extension Id="com.abgeez.socialgrab.panel">
+    <HostList>
+      <Host Name="PPRO" Port="8088"/>
+    </HostList>
+  </Extension>
+</ExtensionList>
